@@ -36,7 +36,7 @@ Currently studying: `C++ (OOP)` `Java (OOP)` `Advanced Algorithms` `Python` `Dat
 
 **ENSAO** · Integrated Preparatory Cycle (STPI)
 2024 – 2026
-`C` `Algorithms` `MATLAB` `Boolean Logic` `Mathematics` `Problem Solving`
+`C` `Algorithms` `Boolean Logic` `Mathematics` `Problem Solving`
 
 
 <img src="assets/assets/divider.svg" width="100%" alt="">
