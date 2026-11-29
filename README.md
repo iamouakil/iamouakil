@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Ouakil Badaoui" width="100%">
+<img src="assets/assets/banner.svg" alt="Ouakil Badaoui" width="100%">
 
 **Computer Engineering Student | Software Development & Tool Building**
 
@@ -12,7 +12,7 @@ Oujda, Morocco
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="">
+<img src="assets/assets/divider.svg" width="100%" alt="">
 
 ## About
 
@@ -28,7 +28,7 @@ Computer Engineering student at ENSAO, Oujda. Drawn to programming and to buildi
 2024 – 2026
 `C` `Algorithms` `MATLAB` `Boolean Logic` `Mathematics` `Problem Solving` `Public Speaking`
 
-<img src="assets/divider.svg" width="100%" alt="">
+<img src="assets/assets/divider.svg" width="100%" alt="">
 
 ## Projects
 
@@ -54,7 +54,7 @@ Personal apps, kept private, each shaped through dozens of versions:
 
 Every idea, feature and refinement comes from Ouakil. The code is AI-built for now, and learning programming is how that changes: full control over every line.
 
-<img src="assets/divider.svg" width="100%" alt="">
+<img src="assets/assets/divider.svg" width="100%" alt="">
 
 ## Beyond Code
 
