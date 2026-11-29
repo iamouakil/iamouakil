@@ -1,4 +1,4 @@
-<div align="center">
+<div align='center'>
 
 
 <img src="assets/assets/banner.svg" alt="Ouakil Badaoui" width="100%">
@@ -31,11 +31,12 @@ Computer Engineering student at ENSAO, Oujda. Drawn to programming and to buildi
 **ENSAO** · Engineering Degree (Ingénieur d'État), Computer Engineering
 2026 – 2029
 `Java` `JavaScript`
+Currently studying: `C++ (OOP)` `Java (OOP)` `Advanced Algorithms` `Python` `Database Engineering` `Data Structures` `Systems Programming` `Digital Electronics` `Prompt Engineering`
 
 
 **ENSAO** · Integrated Preparatory Cycle (STPI)
 2024 – 2026
-`C` `Algorithms` `MATLAB` `Boolean Logic` `Mathematics` `Problem Solving` `Public Speaking`
+`C` `Algorithms` `MATLAB` `Boolean Logic` `Mathematics` `Problem Solving`
 
 
 <img src="assets/assets/divider.svg" width="100%" alt="">
