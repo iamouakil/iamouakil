@@ -30,7 +30,6 @@ Computer Engineering student at ENSAO, Oujda. Drawn to programming and to buildi
 
 **ENSAO** · Engineering Degree (Ingénieur d'État), Computer Engineering
 2026 – 2029
-`Java` `JavaScript`
 Currently studying: `C++ (OOP)` `Java (OOP)` `Advanced Algorithms` `Python` `Database Engineering` `Data Structures` `Systems Programming` `Digital Electronics` `Prompt Engineering`
 
 
