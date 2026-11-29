@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1584" height="396" viewBox="0 0 1584 396" role="img" aria-label="Ouakil Badaoui, Simple on the surface, structured underneath">
+  <rect width="1584" height="396" fill="#F6EEDC"/>
+  <rect x="24" y="24" width="1536" height="348" fill="none" stroke="#B8923A" stroke-width="2"/>
+  <rect x="34" y="34" width="1516" height="328" fill="none" stroke="#D9BE7B" stroke-width="1"/>
+  <g font-family="Consolas, 'Courier New', monospace" fill="#D9BE7B" font-size="64" opacity="0.55">
+    <text x="90" y="110">&lt;/&gt;</text>
+    <text x="1330" y="330">{ }</text>
+  </g>
+  <text x="792" y="190" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="78" fill="#3B2F1E">Ouakil Badaoui</text>
+  <line x1="612" y1="222" x2="972" y2="222" stroke="#B8923A" stroke-width="3"/>
+  <text x="792" y="278" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="34" fill="#7A5C1E">Simple on the surface, structured underneath.</text>
+</svg>
